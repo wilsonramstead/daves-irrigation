@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- DEMO: remove noindex when site goes live -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dave's Irrigation — Sprinkler, Pump &amp; Well Repair in St. Petersburg, FL</title>
+<meta name="description" content="Dave's Irrigation is an owner-operated irrigation company in St. Petersburg, FL — sprinkler repair, pump installs, well systems, head replacement and timer programming. Licensed &amp; insured, rated 4.8 on Google.">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dave's Irrigation — Sprinkler, Pump &amp; Well Repair in St. Petersburg, FL">
+<meta property="og:description" content="Owner-operated irrigation: sprinkler repair, pump installs, well systems, head replacement and timer programming. Licensed &amp; insured, rated 4.8 on Google.">
+<meta property="og:url" content="https://wilsoninnovations.net/daves-irrigation/">
+<meta property="og:image" content="https://wilsoninnovations.net/daves-irrigation/assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dave's Irrigation — Sprinkler, Pump &amp; Well Repair in St. Petersburg, FL">
+<meta name="twitter:description" content="Sprinkler repair, pump installs, well systems and timer programming from an owner-operated local pro. Rated 4.8 on Google.">
+<meta name="twitter:image" content="https://wilsoninnovations.net/daves-irrigation/assets/hero.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Secular+One&family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Dave's Irrigation",
+  "image": "https://wilsoninnovations.net/daves-irrigation/assets/hero.jpg",
+  "url": "https://wilsoninnovations.net/daves-irrigation/",
+  "telephone": "+17273277708",
+  "description": "Owner-operated irrigation company serving St. Petersburg and Pinellas County, Florida — sprinkler repair, pump installation, well systems, head replacement and timer programming.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2010 Union St S",
+    "addressLocality": "St. Petersburg",
+    "addressRegion": "FL",
+    "postalCode": "33712",
+    "addressCountry": "US"
+  },
+  "areaServed": "St. Petersburg, FL and Pinellas County",
+  "openingHours": "Mo-Sa 08:00-17:00",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "17"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --bg:#0c2a1e;          /* deep emerald-black — dark ground */
+    --bg-2:#123726;        /* forest panel */
+    --paper:#f7f2e7;       /* warm sandy-tan — page base */
+    --paper-2:#fffdf8;     /* warm white — card surface */
+    --sand:#efe6d2;        /* sandy band */
+    --sand-line:#e2d5ba;   /* hairline on sand */
+    --ink:#17352a;         /* deep emerald ink — body text */
+    --emerald:#12855a;     /* deep emerald — primary brand */
+    --emerald-deep:#0c6142;/* pressed / hover */
+    --emerald-soft:#5fca97;/* soft emerald */
+    --emerald-tint:#dff0e6;/* pale emerald wash */
+    --sky:#2b9fe0;         /* bright sky-blue — accent */
+    --sky-deep:#1877ad;    /* deep sky-blue */
+    --sky-soft:#9ed6f2;    /* soft sky-blue */
+    --sky-band:#eaf5fc;    /* soft sky wash band */
+    --sky-line:#cfe8f7;    /* hairline on sky */
+    --link:#1877ad;        /* AA link on light */
+    --line:#e8ded0;        /* soft border on sand */
+    --muted:#5c6a5f;       /* soft green-grey text */
+    --shadow:0 14px 38px rgba(12,42,30,.15);
+    --shadow-sm:0 5px 16px rgba(12,42,30,.10);
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip;margin:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Heebo",system-ui,Segoe UI,Arial,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Secular One",Georgia,serif;font-weight:400;line-height:1.06;letter-spacing:.2px;overflow-wrap:break-word}
+  p{overflow-wrap:break-word}
+  a{color:var(--link)}
+  img{max-width:100%;display:block}
+  .wrap{width:100%;max-width:1090px;margin-inline:auto;padding-inline:22px}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.5em;
+    font-family:"Heebo",sans-serif;font-weight:800;font-size:1rem;
+    text-decoration:none;border-radius:12px;
+    padding-top:.8em;padding-bottom:.8em;padding-left:1.25em;padding-right:1.25em;
+    border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease,box-shadow .15s ease,border-color .15s ease;
+    min-width:0;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-call{background:var(--emerald);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-call:hover{background:var(--emerald-deep)}
+  .btn-ghost{background:var(--paper-2);color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--emerald);color:var(--emerald-deep)}
+  .btn-lg{font-size:1.06rem;padding-top:.92em;padding-bottom:.92em;padding-left:1.4em;padding-right:1.4em}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(247,242,231,.94);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .hrow{display:flex;align-items:center;gap:14px;justify-content:space-between;
+    padding-top:11px;padding-bottom:11px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0;text-decoration:none;color:var(--ink)}
+  .brand-mark{
+    flex:0 0 auto;width:46px;height:46px;border-radius:13px;
+    background:linear-gradient(150deg,var(--emerald),var(--sky));color:#fff;display:grid;place-items:center;
+    box-shadow:var(--shadow-sm)
+  }
+  .brand-mark svg{width:26px;height:26px;fill:#fff}
+  .brand-name{font-family:"Secular One",serif;font-size:1.42rem;line-height:1;color:var(--ink);min-width:0}
+  .brand-name small{display:block;font-family:"Heebo",sans-serif;font-weight:700;font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--emerald-deep);margin-top:5px}
+  .hrow .btn{white-space:nowrap}
+  .hcall-txt{display:inline}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;color:#eefaf1;overflow:hidden;background:var(--bg)}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.44;animation:kb 22s ease-out both}
+  @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+  @media (prefers-reduced-motion:reduce){.hero-bg img{animation:none}}
+  .hero-bg::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(12,42,30,.58) 0%,rgba(12,42,30,.72) 52%,rgba(12,42,30,.93) 100%),
+               radial-gradient(120% 92% at 84% 2%,rgba(43,159,224,.34),transparent 56%)}
+  .hero-inner{position:relative;z-index:1;padding-top:66px;padding-bottom:70px;
+    min-height:clamp(540px,82vh,752px);display:flex;flex-direction:column;justify-content:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;
+    font-family:"Heebo",sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;
+    color:var(--emerald-soft);background:rgba(95,202,151,.14);border:1px solid rgba(95,202,151,.34);
+    padding:.5em 1em;border-radius:999px}
+  .hero h1{font-size:clamp(2.45rem,6.6vw,4.35rem);margin:20px 0 0;color:#f4fcf6;max-width:18ch;letter-spacing:.3px;text-wrap:balance}
+  .hero h1 .hl{color:var(--sky-soft)}
+  .hero-sub{font-family:"Heebo",sans-serif;font-size:clamp(1.04rem,2.2vw,1.24rem);max-width:52ch;margin:18px 0 0;color:#d9ece0;line-height:1.6}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-top:26px}
+  .hero-cta .btn-ghost{background:rgba(238,250,241,.08);color:#f4fcf6;border-color:rgba(158,214,242,.5)}
+  .hero-cta .btn-ghost:hover{border-color:var(--sky-soft);color:#fff}
+
+  .ratechip{display:inline-flex;align-items:center;gap:11px;margin-top:24px;align-self:flex-start;
+    background:rgba(238,250,241,.09);border:1px solid rgba(158,214,242,.26);border-radius:13px;
+    padding-top:11px;padding-bottom:11px;padding-left:15px;padding-right:17px}
+  .ratechip .stars{color:var(--emerald-soft);letter-spacing:2px;font-size:1.05rem}
+  .ratechip b{font-family:"Secular One",serif;font-size:1.4rem;color:#f4fcf6;line-height:1}
+  .ratechip span{font-size:.9rem;color:#cfe3d6}
+
+  /* ---------- trust strip ---------- */
+  .strip{background:linear-gradient(90deg,var(--emerald),var(--emerald-deep))}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+    padding-top:24px;padding-bottom:24px}
+  .stat{text-align:center;min-width:0}
+  .stat b{display:block;font-family:"Secular One",serif;font-size:1.85rem;color:#fff;line-height:1}
+  .stat span{display:block;font-family:"Heebo",sans-serif;font-weight:700;font-size:.82rem;margin-top:7px;color:#e2f5e6;letter-spacing:.01em}
+
+  /* ---------- sections ---------- */
+  section{padding-top:70px;padding-bottom:70px}
+  .sec-head{max-width:62ch}
+  .kicker{font-family:"Heebo",sans-serif;font-weight:800;letter-spacing:.15em;text-transform:uppercase;
+    font-size:.74rem;color:var(--sky-deep)}
+  h2{font-size:clamp(2.05rem,4.7vw,3.0rem);margin:8px 0 0}
+  .lead{color:var(--muted);font-size:1.08rem;margin-top:14px;max-width:58ch}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .svc{background:var(--paper-2);border:1px solid var(--line);border-radius:16px;
+    padding-top:26px;padding-bottom:26px;padding-left:22px;padding-right:22px;
+    box-shadow:var(--shadow-sm);min-width:0;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+  .svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--emerald-soft)}
+  .svc .ic{width:46px;height:46px;border-radius:12px;background:var(--emerald-tint);color:var(--emerald-deep);
+    display:grid;place-items:center;margin-bottom:15px}
+  .svc:nth-child(even) .ic{background:var(--sky-band);color:var(--sky-deep)}
+  .svc .ic svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.9}
+  .svc h3{font-size:1.28rem;margin:0 0 5px;line-height:1.1}
+  .svc p{margin:0;color:var(--muted);font-size:.98rem}
+
+  /* why-us band */
+  .promise{background:var(--sky-band);border-top:1px solid var(--sky-line);border-bottom:1px solid var(--sky-line)}
+  .promise-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:46px;align-items:center}
+  .promise-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);min-width:0;
+    aspect-ratio:4/3;border:1px solid var(--sky-line)}
+  .promise-media img{width:100%;height:100%;object-fit:cover}
+  .promise-media .tag{position:absolute;left:14px;bottom:14px;background:rgba(12,42,30,.82);color:#eefaf1;
+    font-family:"Heebo",sans-serif;font-size:.72rem;padding:.5em .8em;border-radius:8px}
+  .plist{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:20px}
+  .plist li{display:flex;gap:15px;min-width:0}
+  .plist .num{flex:0 0 auto;width:40px;height:40px;border-radius:12px;background:var(--emerald);color:#fff;
+    display:grid;place-items:center;font-family:"Secular One",serif;font-size:1.15rem}
+  .plist li:nth-child(2) .num{background:var(--sky)}
+  .plist li:nth-child(3) .num{background:var(--emerald-deep)}
+  .plist h3{font-size:1.16rem;margin:1px 0 3px;line-height:1.12}
+  .plist p{margin:0;color:var(--muted);font-size:.98rem}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .gcard{border-radius:16px;overflow:hidden;position:relative;box-shadow:var(--shadow-sm);
+    border:1px solid var(--line);min-width:0;aspect-ratio:4/5;background:var(--bg-2)}
+  .gcard img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+  .gcard:hover img{transform:scale(1.05)}
+  .gcard .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 16px 13px;color:#f4fcf6;
+    background:linear-gradient(180deg,transparent,rgba(12,42,30,.9));
+    font-family:"Secular One",serif;font-size:1.18rem;line-height:1.14}
+  .gal-note{margin-top:16px;font-size:.86rem;color:var(--muted);font-style:italic}
+
+  /* reviews */
+  .reviews{background:var(--bg);color:#e7f2eb}
+  .reviews .kicker{color:var(--emerald-soft)}
+  .reviews h2{color:#f4fcf6}
+  .reviews .lead{color:#c8dccf}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:20px;margin-top:40px}
+  .rev{background:rgba(238,250,241,.05);border:1px solid rgba(158,214,242,.16);border-radius:16px;
+    padding-top:24px;padding-bottom:24px;padding-left:24px;padding-right:24px;min-width:0;
+    display:flex;flex-direction:column}
+  .rev .stars{color:var(--emerald-soft);letter-spacing:2px;font-size:1rem}
+  .rev blockquote{margin:14px 0 0;font-size:1rem;line-height:1.62;color:#eaf4ee;font-family:"Heebo",sans-serif}
+  .rev .who{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:11px}
+  .rev .av{width:40px;height:40px;border-radius:12px;background:linear-gradient(150deg,var(--emerald),var(--sky));color:#fff;
+    display:grid;place-items:center;font-family:"Secular One",serif;font-size:1.05rem;flex:0 0 auto}
+  .rev .who b{display:block;font-family:"Heebo",sans-serif;font-weight:800;font-size:.96rem;color:#f4fcf6}
+  .rev .who span{font-size:.8rem;color:#a9c4b4}
+
+  /* visit / cta */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+  .infocard{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;
+    padding-top:28px;padding-bottom:28px;padding-left:28px;padding-right:28px;box-shadow:var(--shadow-sm)}
+  .infocard h3{font-size:1.44rem;margin:0 0 4px;line-height:1.08}
+  .inforow{display:flex;gap:13px;align-items:flex-start;padding-top:15px;padding-bottom:15px;
+    border-top:1px solid var(--line);min-width:0}
+  .inforow:first-of-type{border-top:0;padding-top:6px}
+  .inforow .ic{flex:0 0 auto;width:40px;height:40px;border-radius:11px;background:var(--emerald-tint);
+    color:var(--emerald-deep);display:grid;place-items:center}
+  .inforow .ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9}
+  .inforow b{display:block;font-family:"Heebo",sans-serif;font-weight:800}
+  .inforow a{color:var(--link);text-decoration:none;overflow-wrap:break-word}
+  .inforow a:hover{text-decoration:underline}
+  .inforow span{color:var(--muted);font-size:.95rem}
+  .hours{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;margin-top:2px;font-size:.95rem}
+  .hours span:nth-child(odd){color:var(--ink);font-weight:600}
+  .hours span:nth-child(even){color:var(--muted);text-align:right}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+  .maplink{display:block;margin-top:18px;border-radius:18px;overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);text-decoration:none;position:relative;background:var(--sky-band)}
+  .maplink .mimg{aspect-ratio:16/9;position:relative;overflow:hidden}
+  .maplink .mimg img{width:100%;height:100%;object-fit:cover;opacity:.98}
+  .maplink .mbar{display:flex;align-items:center;gap:11px;padding:15px 18px;background:var(--paper-2)}
+  .maplink .mbar b{display:block;font-family:"Heebo",sans-serif;font-weight:800;font-size:.98rem;color:var(--ink)}
+  .maplink .mbar span{font-size:.85rem;color:var(--muted)}
+  .maplink .pin{margin-left:auto;color:var(--emerald-deep);font-weight:800;font-size:.9rem;white-space:nowrap}
+
+  /* footer */
+  footer.site{background:var(--bg);color:#b6cabd;padding-top:50px;padding-bottom:40px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px}
+  footer.site .brand-name{color:#f4fcf6}
+  footer.site .brand-name small{color:var(--emerald-soft)}
+  footer .fcol h4{font-family:"Secular One",serif;font-size:1.12rem;color:#eaf4ee;margin:0 0 10px;line-height:1.1}
+  footer .fcol a{color:#b6cabd;text-decoration:none;display:block;margin-bottom:8px;font-size:.95rem;overflow-wrap:break-word}
+  footer .fcol a:hover{color:var(--emerald-soft)}
+  footer .fcol p{margin:0 0 8px;font-size:.95rem;color:#b6cabd}
+  .foot-note{margin-top:34px;padding-top:22px;border-top:1px solid rgba(158,214,242,.14);
+    display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;color:#93a89b}
+  .foot-note a{color:var(--emerald-soft);text-decoration:none}
+  .foot-note a:hover{text-decoration:underline}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(24px) scale(.98);filter:blur(6px);
+    transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1),filter .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none;filter:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;filter:none;transition:none}}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    .promise-grid,.visit-grid{grid-template-columns:1fr;gap:32px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .svc-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    .strip .wrap{grid-template-columns:1fr 1fr;gap:22px 14px}
+    .gal{grid-template-columns:1fr 1fr}
+    .hcall-txt{display:none}
+    .btn-call{padding-left:.9em;padding-right:.9em}
+  }
+  @media (max-width:560px){
+    .brand-name{white-space:normal;font-size:1.14rem;line-height:1.1;max-width:11em}
+    .brand-name small{font-size:.55rem}
+    .brand-mark{width:42px;height:42px}
+    .hero-inner{padding-top:48px;padding-bottom:54px}
+  }
+  @media (max-width:440px){
+    .svc-grid,.gal,.foot-grid{grid-template-columns:1fr}
+    body{font-size:16px}
+  }
+  :focus-visible{outline:3px solid var(--emerald);outline-offset:2px;border-radius:4px}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap hrow">
+    <a class="brand" href="#top" aria-label="Dave's Irrigation home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5c3.6 4.4 6 7.9 6 11a6 6 0 11-12 0c0-3.1 2.4-6.6 6-11z"/></svg></span>
+      <span class="brand-name">Dave's Irrigation<small>Wells &middot; Sprinklers &middot; Pumps &middot; St. Petersburg</small></span>
+    </a>
+    <a class="btn btn-call" href="tel:+17273277708" aria-label="Call Dave's Irrigation at (727) 327-7708"><span aria-hidden="true">&#9742;</span> <span class="hcall-txt">(727) 327-7708</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding:0">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/hero.jpg" alt="">
+    </div>
+    <div class="wrap hero-inner">
+      <span class="eyebrow"><span aria-hidden="true">&#9733;</span> Owner-Operated &middot; Licensed &amp; Insured</span>
+      <h1>Green lawns start with irrigation <span class="hl">done right</span>.</h1>
+      <p class="hero-sub">Dave's Irrigation keeps St. Petersburg yards healthy &mdash; sprinkler repair, pump installs, well systems and head replacement from an owner who diagnoses the real problem, explains what he's doing, and charges a fair price.</p>
+      <div class="hero-cta">
+        <a class="btn btn-call btn-lg" href="tel:+17273277708"><span aria-hidden="true">&#9742;</span> Call (727) 327-7708</a>
+        <a class="btn btn-ghost btn-lg" href="#work"><span aria-hidden="true">&#9698;</span> See our work</a>
+      </div>
+      <div class="ratechip">
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <b>4.8</b>
+        <span>rated on Google</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <div class="stat"><b>4.8&#9733;</b><span>Rated on Google</span></div>
+      <div class="stat"><b>Licensed</b><span>&amp; insured</span></div>
+      <div class="stat"><b>Same day</b><span>Fast response</span></div>
+      <div class="stat"><b>Owner</b><span>Dave does the work</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="wrap reveal">
+    <div class="sec-head">
+      <span class="kicker">What we do</span>
+      <h2>Wells, sprinklers &amp; pumps.</h2>
+      <p class="lead">From a brown, crispy yard to a system that finally runs right &mdash; Dave finds what's actually wrong, fixes it properly, and takes the time to show you how everything works.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c3.2 3.9 5.3 7 5.3 9.7A5.3 5.3 0 0 1 12 18a5.3 5.3 0 0 1-5.3-5.3C6.7 10 8.8 6.9 12 3z"/><path d="M12 18v3"/></svg></div>
+        <h3>Sprinkler Repair</h3>
+        <p>Broken, clogged or leaking heads and lines tracked down and fixed &mdash; so the whole yard gets watered again.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="6"/><path d="M12 7V3M9 3h6"/><path d="M12 13l3-2"/></svg></div>
+        <h3>Pump Install &amp; Repair</h3>
+        <p>New pump installations, worn housings, shaft seals and check valves replaced &mdash; the heart of your system working like new.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21c4-3 7-6.4 7-10a7 7 0 0 0-14 0c0 3.6 3 7 7 10z"/><path d="M9 11h6M12 8v6"/></svg></div>
+        <h3>Well Systems</h3>
+        <p>Shallow-water wells diagnosed and installed &mdash; from lake-fed intakes to a fresh well when the old one can't keep up.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg></div>
+        <h3>Head Replacement &amp; Raising</h3>
+        <p>Sprinkler heads swapped, aimed and raised where the lawn actually needs the water &mdash; even, edge-to-edge coverage.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v4l3 2"/></svg></div>
+        <h3>Timer &amp; Controller Setup</h3>
+        <p>Controllers programmed and explained &mdash; so you know exactly how to run and adjust your own system.</p>
+      </div>
+      <div class="svc">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 8v4l3 2"/><path d="M16 3l5 5-2 2"/></svg></div>
+        <h3>Diagnostics &amp; Troubleshooting</h3>
+        <p>Low water flow, a system losing its prime, a yard turning brown &mdash; Dave chases down the root cause and fixes it right.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="promise">
+    <div class="wrap promise-grid reveal">
+      <div class="promise-media">
+        <img src="assets/feature.jpg" alt="The Dave's Irrigation service van — lettered Wells, Sprinklers, Pumps, Licensed &amp; Insured — parked at a St. Petersburg job" loading="lazy">
+        <span class="tag">Dave's Irrigation &mdash; Wells &middot; Sprinklers &middot; Pumps</span>
+      </div>
+      <div>
+        <span class="kicker">Why St. Pete calls Dave</span>
+        <h2>Knows his trade &mdash; and won't BS you.</h2>
+        <p class="lead">Ask around and the same thing comes up: Dave shows up, figures out what's really going on, and only recommends what you actually need. Here's what earns the 4.8.</p>
+        <ul class="plist">
+          <li>
+            <span class="num">1</span>
+            <div>
+              <h3>Owner-operated &amp; knowledgeable</h3>
+              <p>Dave does the work himself and knows irrigation inside out &mdash; customers call him detailed, efficient, and happy to explain exactly what he's doing and why.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <div>
+              <h3>Diagnoses the real problem</h3>
+              <p>A "simple" pump that turned out to be a bad check valve, worn seals and a too-shallow well &mdash; Dave finds the actual cause instead of throwing parts at it.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <div>
+              <h3>Honest work, fair prices</h3>
+              <p>Same-day and next-morning response, reasonable pricing, and no upselling &mdash; when Dave recommends something, customers trust that it's necessary.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="wrap reveal" id="work">
+    <div class="sec-head">
+      <span class="kicker">On the job</span>
+      <h2>Real repairs, real green.</h2>
+      <p class="lead">A look at the kind of work that keeps local lawns healthy &mdash; pumps, heads and full-coverage systems.</p>
+    </div>
+    <div class="gal">
+      <div class="gcard">
+        <img src="assets/g1.jpg" alt="A freshly plumbed irrigation pump and valve manifold with new white PVC fittings" loading="lazy">
+        <span class="cap">Pump &amp; valve work</span>
+      </div>
+      <div class="gcard">
+        <img src="assets/g2.jpg" alt="A sprinkler head spraying a fine arc of water across thick green grass" loading="lazy">
+        <span class="cap">Dialed-in coverage</span>
+      </div>
+      <div class="gcard">
+        <img src="assets/g3.jpg" alt="Sprinklers watering a healthy green lawn beside a home at golden hour" loading="lazy">
+        <span class="cap">Lush, even lawns</span>
+      </div>
+    </div>
+    <p class="gal-note">Photos are from Dave's own jobs &mdash; we'll feature more of your neighborhood's work once the site goes live.</p>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews">
+    <div class="wrap reveal">
+      <div class="sec-head">
+        <span class="kicker">What neighbors say</span>
+        <h2>Rated 4.8, and the reviews sound like this.</h2>
+        <p class="lead">Real Google reviews from St. Petersburg&ndash;area customers.</p>
+      </div>
+      <div class="rev-grid">
+        <div class="rev">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>&ldquo;Dave did an amazing job on repairing our irrigation system and definitely knows his trade. He explained in detail what he was upgrading and why. He did a ton of work for us with a new pump install and then replaced about 30 sprinkler heads and raised several for us. Highly recommended and very reasonable prices.&rdquo;</blockquote>
+          <div class="who"><span class="av" aria-hidden="true">S</span><div><b>Steve B.</b><span>Google review</span></div></div>
+        </div>
+        <div class="rev">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>&ldquo;Dave did a great job repairing the intake line and installing a new pump for our lake-fed irrigation system. He responded to our call immediately and had the system back up &amp; running within two days. I'd recommend him very highly.&rdquo;</blockquote>
+          <div class="who"><span class="av" aria-hidden="true">B</span><div><b>Bernard H.</b><span>Google review</span></div></div>
+        </div>
+        <div class="rev">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>&ldquo;Dave is amazing! He arrived the same day and had my irrigation system up and running in under a couple of hours. He was also kind enough to take the time to show me how to program my timer. He is very personable, and willing to share his vast knowledge. I highly recommend!!&rdquo;</blockquote>
+          <div class="who"><span class="av" aria-hidden="true">K</span><div><b>Kate L.</b><span>Google review</span></div></div>
+        </div>
+        <div class="rev">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>&ldquo;Dave is extremely knowledgeable and efficient. He gets the job done with a friendly and professional demeanor. I always appreciate his willingness to educate me on my irrigation system so I can better manage it. He also doesn't BS me &mdash; if Dave recommends something, I feel confident that it's necessary.&rdquo;</blockquote>
+          <div class="who"><span class="av" aria-hidden="true">L</span><div><b>Lowry C.</b><span>Google review</span></div></div>
+        </div>
+        <div class="rev">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <blockquote>&ldquo;My yard was turning brown and crispy. Dave walked me through everything he was doing &mdash; replaced the bad check valve, then the pump housing and shaft seals, and diagnosed that my well was too shallow. He put in a new well system, arrived at 8AM and was done by 1PM, at a very reasonable price. My yard is lush and green again &mdash; thanks Dave!!!&rdquo;</blockquote>
+          <div class="who"><span class="av" aria-hidden="true">M</span><div><b>Matthew J.</b><span>Google review</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section class="wrap reveal" id="contact">
+    <div class="visit-grid">
+      <div>
+        <span class="kicker">Get on the schedule</span>
+        <h2>Call Dave and we'll take it from here.</h2>
+        <p class="lead">Tell Dave what your sprinklers or pump are doing and he'll get you on the schedule &mdash; often same-day. No pushy sales, just an honest look and a fair price.</p>
+        <div class="cta-actions">
+          <a class="btn btn-call btn-lg" href="tel:+17273277708"><span aria-hidden="true">&#9742;</span> Call (727) 327-7708</a>
+          <a class="btn btn-ghost btn-lg" href="sms:+17273277708"><span aria-hidden="true">&#9993;</span> Text us</a>
+        </div>
+        <a class="maplink" href="tel:+17273277708">
+          <div class="mimg"><img src="assets/band.jpg" alt="A wide green lawn with several sprinklers running at once" loading="lazy"></div>
+          <div class="mbar">
+            <div><b>Serving St. Petersburg &amp; Pinellas County</b><span>Call or text &mdash; we'll take it from there</span></div>
+            <span class="pin">Call us &rsaquo;</span>
+          </div>
+        </a>
+      </div>
+      <div class="infocard">
+        <h3>Dave's Irrigation</h3>
+        <div class="inforow">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.3-7-11a7 7 0 0114 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <div><b>Service area</b><span style="display:block;color:var(--ink)">St. Petersburg &amp; Pinellas County, FL</span></div>
+        </div>
+        <div class="inforow">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 005 5L15 14l5 2v3a2 2 0 01-2 2A16 16 0 014 5a2 2 0 012-2z"/></svg></span>
+          <div><b>Call or text</b><a href="tel:+17273277708">(727) 327-7708</a></div>
+        </div>
+        <div class="inforow">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+          <div style="flex:1">
+            <b>Hours</b>
+            <div class="hours">
+              <span>Mon &ndash; Fri</span><span>8:00 AM &ndash; 5:00 PM</span>
+              <span>Saturday</span><span>8:00 AM &ndash; 5:00 PM</span>
+              <span>Sunday</span><span>Closed</span>
+            </div>
+          </div>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-call" href="tel:+17273277708"><span aria-hidden="true">&#9742;</span> Call now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="fcol">
+        <span class="brand-name" style="font-family:'Secular One',serif;font-size:1.42rem;">Dave's Irrigation<small style="display:block;font-family:'Heebo',sans-serif;font-weight:700;font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;margin-top:6px;">Wells &middot; Sprinklers &middot; Pumps &middot; St. Petersburg, FL</small></span>
+        <p style="margin-top:14px;max-width:34ch;">Owner-operated irrigation keeping St. Petersburg lawns green &mdash; sprinkler repair, pumps, well systems and honest advice. Licensed &amp; insured.</p>
+      </div>
+      <div class="fcol">
+        <h4>Contact</h4>
+        <a href="tel:+17273277708">(727) 327-7708</a>
+        <a href="sms:+17273277708">Text us &mdash; St. Petersburg &amp; Pinellas</a>
+        <p style="margin-top:6px;">Mon&ndash;Sat 8AM&ndash;5PM</p>
+      </div>
+      <div class="fcol">
+        <h4>Service</h4>
+        <a href="#work">Sprinkler Repair</a>
+        <a href="#work">Pump Install &amp; Repair</a>
+        <a href="#work">Well Systems</a>
+        <a href="#work">Head Replacement</a>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>&copy; 2026 Dave's Irrigation &middot; St. Petersburg, FL</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in')});return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} });
+    },{threshold:0, rootMargin:'0px 0px 12% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+</body>
+</html>
